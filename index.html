@@ -196,7 +196,7 @@ window.addEventListener("keydown", e => {
         game.togglePause();
     }
     if (e.code === "Enter") {
-        if (game.state === "gameover" || game.state === "victory") {
+        if (game.state === "menu" || game.state === "gameover" || game.state === "victory") {
             game.restart();
         }
     }
